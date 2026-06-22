@@ -67,16 +67,16 @@ export default function CustomCursor() {
           position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;
           border-radius: 9999px; will-change: transform; margin-left: -4px; margin-top: -4px;
         }
-        .cursor-dot { width: 8px; height: 8px; background: #c8ff00; }
+        .cursor-dot { width: 8px; height: 8px; background: #0099ff; }
         .cursor-ring {
           width: 36px; height: 36px; margin-left: -18px; margin-top: -18px;
-          border: 1px solid rgba(245,245,240,0.6);
+          border: 1px solid rgba(255,255,255,0.6);
           transition: width .25s ease, height .25s ease, margin .25s ease,
                       background-color .25s ease, border-color .25s ease;
         }
         .cursor-ring.cursor-grow {
           width: 64px; height: 64px; margin-left: -32px; margin-top: -32px;
-          background: rgba(200,255,0,0.12); border-color: rgba(200,255,0,0.6);
+          background: rgba(0,153,255,0.12); border-color: rgba(0,153,255,0.6);
         }
       `}</style>
       <div ref={ringRef} className="cursor-ring" />

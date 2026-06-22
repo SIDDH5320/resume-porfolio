@@ -8,10 +8,11 @@ export const BASE = import.meta.env.BASE_URL // '/resume-porfolio/'
 export const profile = {
   name: 'Siddh Shah',
   role: 'Web Developer',
-  location: 'Ahmedabad, Gujarat',
+  location: 'Ahmedabad, India',
   initials: 'SS',
+  // Short marquee tagline (Billie hero scrolls a one-liner)
   tagline:
-    'Web Developer building clean, reliable backends and interfaces — PHP (Laravel & CodeIgniter) and ReactJS.',
+    'Web Developer based in Ahmedabad, building clean, reliable backends and interfaces in PHP (Laravel & CodeIgniter) and ReactJS.',
   // Warmer, first-person about paragraph (drafted from the resume summary).
   about: [
     "I'm a web developer based in Ahmedabad with over a year of professional experience plus internships across product and client teams.",
@@ -29,10 +30,39 @@ export const contact = {
 }
 
 export const navLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Work', href: '#work' },
+  { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
+]
+
+// Billie "Services" section — what I do (derived from the resume skill set)
+export const services = [
+  'Backend Development',
+  'Laravel & CodeIgniter Apps',
+  'REST API Integration',
+  'React Frontends',
+  'Database Design',
+  'Channel Partner Portals',
+  'E-commerce Builds',
+  'Bug Fixing & Performance',
+]
+
+// Billie "Clients" logo marquee → adapted to a tech-stack marquee
+export const techMarquee = [
+  'PHP',
+  'Laravel',
+  'CodeIgniter',
+  'React.js',
+  'Next.js',
+  'MySQL',
+  'MongoDB',
+  'REST APIs',
+  'JavaScript',
+  'jQuery',
+  'Bootstrap',
+  'Git',
 ]
 
 export const skills = [
@@ -95,13 +125,17 @@ export const experience = [
 ]
 
 // Described-only cards. Client work is internal/NDA → no screenshots.
+// `category` mirrors Billie's right-hand label; `thumb` is the gradient used
+// for the cursor-following hover preview (in place of a screenshot).
 export const projects = [
   {
     title: 'PUCHO.ai — Channel Partner Portal',
     blurb:
       'A Laravel portal for partner onboarding, cross-client lead-conversion tracking, and commission-management workflows.',
     tags: ['Laravel', 'PHP', 'MySQL', 'REST API'],
+    category: 'Laravel Portal',
     type: 'Client · Internal',
+    thumb: ['#0099ff', '#0b3a66'],
     links: [],
   },
   {
@@ -109,7 +143,9 @@ export const projects = [
     blurb:
       'Core backend modules and REST API integrations for a healthcare-focused platform, built on CodeIgniter.',
     tags: ['CodeIgniter', 'PHP', 'REST API', 'MySQL'],
+    category: 'Backend / API',
     type: 'Client · Internal',
+    thumb: ['#22c55e', '#0c3b2a'],
     links: [],
   },
   {
@@ -117,7 +153,9 @@ export const projects = [
     blurb:
       'Backend business logic, database design and CRUD modules for a pharma/vetcare business application.',
     tags: ['CodeIgniter', 'PHP', 'MySQL'],
+    category: 'Business App',
     type: 'Client · Internal',
+    thumb: ['#a78bfa', '#2a1f55'],
     links: [],
   },
   {
@@ -125,7 +163,9 @@ export const projects = [
     blurb:
       'An e-commerce frontend with product browsing and cart, global state via Redux Toolkit, and Firebase deployment.',
     tags: ['ReactJS', 'Redux Toolkit', 'React Router', 'Firebase'],
+    category: 'React E-commerce',
     type: 'Personal · Public',
+    thumb: ['#ffd98e', '#5c4316'],
     links: [
       { label: 'GitHub', href: 'https://github.com/SIDDH5320/Amazon_Clone' },
       { label: 'Live', href: 'https://challenge-beee1.web.app/' },
@@ -136,7 +176,9 @@ export const projects = [
     blurb:
       'A car rental site with user authentication, booking and full CRUD, built in core PHP with MySQL.',
     tags: ['Core PHP', 'MySQL'],
+    category: 'PHP / MySQL',
     type: 'Personal · Public',
+    thumb: ['#f472b6', '#4a1330'],
     links: [{ label: 'GitHub', href: 'https://github.com/SIDDH5320/Car-Rental-by-Siddh' }],
   },
 ]

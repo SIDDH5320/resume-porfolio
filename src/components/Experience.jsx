@@ -7,7 +7,7 @@ export default function Experience() {
       <div className="container-x">
         <Reveal>
           <p className="eyebrow mb-4">Experience</p>
-          <h2 className="font-display text-4xl md:text-6xl font-bold tracking-tight mb-16">
+          <h2 className="font-display text-4xl md:text-7xl font-extrabold tracking-[-0.03em] mb-16">
             Where I&apos;ve worked
           </h2>
         </Reveal>

@@ -2,9 +2,11 @@ import SmoothScroll from './components/SmoothScroll'
 import CustomCursor from './components/CustomCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/About'
-import Experience from './components/Experience'
 import Projects from './components/Projects'
+import About from './components/About'
+import Services from './components/Services'
+import Experience from './components/Experience'
+import TechMarquee from './components/TechMarquee'
 import Contact from './components/Contact'
 
 export default function App() {
@@ -14,9 +16,11 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
-        <Experience />
         <Projects />
+        <About />
+        <Services />
+        <Experience />
+        <TechMarquee />
         <Contact />
       </main>
     </SmoothScroll>

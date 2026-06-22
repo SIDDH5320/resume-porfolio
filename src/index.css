@@ -63,7 +63,7 @@ html.lenis body {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #0a0a0a;
+  background: #0f0e0e;
 }
 ::-webkit-scrollbar-thumb {
   background: #2a2a28;
@@ -71,4 +71,27 @@ html.lenis body {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #3a3a36;
+}
+
+/* Marquee: track holds the content twice; -50% loop = seamless scroll */
+.marquee {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  user-select: none;
+}
+.marquee__track {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  width: max-content;
+  white-space: nowrap;
+}
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track {
+    animation: none !important;
+  }
 }
