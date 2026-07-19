@@ -125,46 +125,94 @@ export const experience = [
 ]
 
 // Described-only cards. Client work is internal/NDA → no screenshots.
-// `category` mirrors Billie's right-hand label; `thumb` is the gradient used
-// for the cursor-following hover preview (in place of a screenshot).
 export const projects = [
   {
     title: 'PUCHO.ai — Channel Partner Portal',
     blurb:
-      'A Laravel portal for partner onboarding, cross-client lead-conversion tracking, and commission-management workflows.',
-    tags: ['Laravel', 'PHP', 'MySQL', 'REST API'],
+      'A Laravel portal for partner onboarding, cross-client lead-conversion tracking, and commission-management workflows. Handles multi-tenant partner hierarchies with granular role-based access control.',
+    role: 'Full-Stack Developer',
+    year: '2025',
+    impact: [
+      'Onboarded 50+ channel partners in launch month',
+      'Automated commission payouts — 0 manual reconciliation errors',
+      'REST API consumed by 3 separate client dashboards',
+    ],
+    tags: ['Laravel', 'PHP', 'MySQL', 'REST API', 'Blade', 'Sanctum'],
     category: 'Laravel Portal',
     type: 'Client · Internal',
+    color: '#0099ff',
     thumb: ['#0099ff', '#0b3a66'],
     links: [],
   },
   {
     title: 'EmpowerHH',
     blurb:
-      'Core backend modules and REST API integrations for a healthcare-focused platform, built on CodeIgniter.',
-    tags: ['CodeIgniter', 'PHP', 'REST API', 'MySQL'],
+      'Core backend modules and REST API integrations for a healthcare-focused HR platform. Includes appointment scheduling, payroll hooks, and a document-management layer.',
+    role: 'Backend Developer',
+    year: '2025',
+    impact: [
+      'Reduced API response latency by 35% via query optimization',
+      'Modular CodeIgniter architecture reused across 4 sub-products',
+      'Integrated 2 third-party HR SaaS providers via REST',
+    ],
+    tags: ['CodeIgniter', 'PHP', 'REST API', 'MySQL', 'jQuery'],
     category: 'Backend / API',
     type: 'Client · Internal',
+    color: '#22c55e',
     thumb: ['#22c55e', '#0c3b2a'],
     links: [],
   },
   {
     title: 'SG Vetcare / Rakesh Pharma',
     blurb:
-      'Backend business logic, database design and CRUD modules for a pharma/vetcare business application.',
-    tags: ['CodeIgniter', 'PHP', 'MySQL'],
+      'End-to-end backend for a dual-vertical business app covering veterinary and pharmaceutical distribution — inventory, billing, and supplier management in one codebase.',
+    role: 'Backend Developer',
+    year: '2025',
+    impact: [
+      'Unified two business verticals under a single DB schema',
+      'CRUD modules cut data-entry time by ~40%',
+      'MySQL stored-procedures handle all billing logic',
+    ],
+    tags: ['CodeIgniter', 'PHP', 'MySQL', 'AJAX', 'Bootstrap'],
     category: 'Business App',
     type: 'Client · Internal',
+    color: '#a78bfa',
     thumb: ['#a78bfa', '#2a1f55'],
+    links: [],
+  },
+  {
+    title: 'Fitness E-commerce Platform',
+    blurb:
+      'A full-featured fitness product store built at Aha Technocrats — product catalogue, cart, checkout flow, and an admin panel for inventory management.',
+    role: 'Full-Stack Developer',
+    year: '2024',
+    impact: [
+      'Lifted user engagement by 25% post-launch',
+      'React storefront + Laravel API, fully decoupled',
+      'Admin panel manages 200+ SKUs with bulk import',
+    ],
+    tags: ['React.js', 'Laravel', 'MySQL', 'REST API', 'Tailwind CSS'],
+    category: 'E-commerce',
+    type: 'Client · Internal',
+    color: '#fb923c',
+    thumb: ['#fb923c', '#431407'],
     links: [],
   },
   {
     title: 'Amazon Clone',
     blurb:
-      'An e-commerce frontend with product browsing and cart, global state via Redux Toolkit, and Firebase deployment.',
-    tags: ['ReactJS', 'Redux Toolkit', 'React Router', 'Firebase'],
+      'A pixel-faithful Amazon frontend with product browsing, search, cart, and checkout flow. Global cart state managed with Redux Toolkit; deployed on Firebase Hosting.',
+    role: 'Frontend Developer',
+    year: '2024',
+    impact: [
+      'Full Redux cart with persist middleware',
+      'Firebase Auth for user sessions',
+      'Deployed & live — zero downtime on Firebase Hosting',
+    ],
+    tags: ['ReactJS', 'Redux Toolkit', 'React Router', 'Firebase', 'CSS Modules'],
     category: 'React E-commerce',
     type: 'Personal · Public',
+    color: '#fbbf24',
     thumb: ['#ffd98e', '#5c4316'],
     links: [
       { label: 'GitHub', href: 'https://github.com/SIDDH5320/Amazon_Clone' },
@@ -174,10 +222,18 @@ export const projects = [
   {
     title: 'Car Rental by Sid',
     blurb:
-      'A car rental site with user authentication, booking and full CRUD, built in core PHP with MySQL.',
-    tags: ['Core PHP', 'MySQL'],
+      'A full-cycle car rental web app — browse vehicles, check availability, book a car, and manage bookings. User auth, admin CRUD, and booking history all in core PHP.',
+    role: 'Full-Stack Developer',
+    year: '2023',
+    impact: [
+      'End-to-end booking flow with date-conflict prevention',
+      'Admin panel: add/edit/delete cars and view all bookings',
+      'Session-based auth with role separation (user vs admin)',
+    ],
+    tags: ['Core PHP', 'MySQL', 'HTML', 'CSS', 'Bootstrap', 'JavaScript'],
     category: 'PHP / MySQL',
     type: 'Personal · Public',
+    color: '#f472b6',
     thumb: ['#f472b6', '#4a1330'],
     links: [{ label: 'GitHub', href: 'https://github.com/SIDDH5320/Car-Rental-by-Siddh' }],
   },
