@@ -46,7 +46,6 @@ export const services = [
   'Database Design',
   'Channel Partner Portals',
   'E-commerce Builds',
-  'Bug Fixing & Performance',
 ]
 
 // Billie "Clients" logo marquee → adapted to a tech-stack marquee
@@ -197,6 +196,26 @@ export const projects = [
     color: '#fb923c',
     thumb: ['#fb923c', '#431407'],
     links: [],
+  },
+  {
+    title: 'Marketive',
+    blurb:
+      'A modern ReactJS marketing website for Marketive, an Australian digital marketing agency. Built with a clean component-driven architecture, smooth animations, and a fully responsive layout tailored for conversion.',
+    role: 'Frontend Developer',
+    year: '2024',
+    impact: [
+      'Fully responsive across mobile, tablet, and desktop viewports',
+      'Component-driven React architecture for easy scalability',
+      'Live and deployed at marketive.com.au',
+    ],
+    tags: ['React.js', 'JavaScript', 'CSS', 'HTML', 'Responsive Design'],
+    category: 'React Website',
+    type: 'Client · Public',
+    color: '#38bdf8',
+    thumb: ['#38bdf8', '#0c2a3b'],
+    links: [
+      { label: 'Live', href: 'https://marketive.com.au/' },
+    ],
   },
   {
     title: 'Amazon Clone',
